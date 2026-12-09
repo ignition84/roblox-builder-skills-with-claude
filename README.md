@@ -15,8 +15,8 @@ Claude tells you which script type to create and where it goes in Studio.
 Server-side checks help keep players from easily cheating with fake remotes.
 Every answer ends with a short test checklist.
 Monetization advice puts fun first and avoids pay-to-win traps.
-Example
 
+Example:
 You: I want to make a pet extraction PvP game with squads. Where do I start?
 
 Claude: Core loop: Queue, Drop in, Fight, Extract, Upgrade. Your first playable is a lobby, one map, and saving. Build order: 1) Lobby screen with SHOP, LOADOUT and PLAY, 2) Server-owned player data and saving, 3) One match with an extraction zone.
